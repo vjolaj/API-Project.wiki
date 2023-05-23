@@ -1,0 +1,9 @@
+Project Reflections
+Building my first backend app at AppAcademy has been a challenging yet rewarding experience. Though I was overwhelmed at first, once I started to better understand the code base and the documentation requirements, I was able to start successfully writing and deploying my endpoints. Though I feel that my code is too verbose and repetitive as it stands, I am proud of being able to put the skills I have learned over the last 12 weeks at AppAcademy to use in building a functional app.
+
+I believe that several parts of the code need improvement. Within each set of features, I noticed that there was repetitive logic in several of the endpoints. I hope to be able to make this code DRY-er by exporting that logic (for example, validations) into helper functions and plugging them in whenever I need to use them. Furthermore, I hope to be able to make several of my queries more efficient. Currently, the queries related to timing in the bookings feature are N+1 queries. 
+
+I found myself stuck at several points throughout this project. Most of the issues I ran into stemmed from my unfamiliarity with deploying my web service to Render. Having my classmates and TAs available for guidance was incredibly fruitful, and the week made me feel more comfortable with crafting good questions as opposed to having someone provide one-on-one help. I also found myself having to read more documentation and seek outside resources online, two practices which were incredibly helpful in this solo-programming project.
+
+This project made me realize that I definitely enjoy backend development. I liked tracking down the flow and logic of the requests and building the database. Overall, it was incredibly satisfying to complete each endpoint successfully and I am excited to start building the frontend portion of this project.
+
